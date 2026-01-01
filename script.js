@@ -5,6 +5,7 @@ document.querySelector('#calculate').addEventListener('click',()=>{
 
     const resultado = valorInicial * (1 + taxaJuros) ** tempoInvestido
 
-    document.querySelector('#total').innerHTML = `R$ ${resultado.toFixed(2)}`
+    document.querySelector('#total').innerHTML = `R$ ${resultado.toFixed(2).replace('.',',')}`
     
+
 })
